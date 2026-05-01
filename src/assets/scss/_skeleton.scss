@@ -1,0 +1,7 @@
+@use '@nxt/styles/modules/mixins' as *;
+@use '@nxt/styles/modules/skeleton' as skeleton;
+
+.scc-in-menu {
+  box-shadow: inset 0 0 1px rgba(#000, 1);
+  @include skeleton.ssc-animation($on-dark: true);
+}

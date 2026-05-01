@@ -1,0 +1,39 @@
+<template>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="50"
+  height="60"
+  viewBox="0 0 50 60"
+  fill="none"
+>
+  <rect
+    width="50"
+    height="60"
+    fill="white"
+  />
+  <path
+    d="M6.5 58V20H45"
+    stroke="black"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="13"
+    y="31.5"
+    width="12"
+    height="26"
+    stroke="black"
+  />
+  <rect
+    x="32"
+    y="31.5"
+    width="12"
+    height="12"
+    stroke="black"
+  />
+  <path
+    d="M47.5 17.5H2L15.5 3H47.5"
+    stroke="black"
+    stroke-linejoin="round"
+  />
+</svg>
+</template>
